@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://t.me/prof410"><img src="https://img.shields.io/badge/Telegram-@prof410-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:prof410412@gmail.com"><img src="https://img.shields.io/badge/Email-prof410412@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://prof410.github.io/"><img src="https://img.shields.io/badge/Portfolio-prof410.github.io-1d5d9b?style=for-the-badge" alt="Portfolio"></a>
 </p>
 
 ## Обо мне
@@ -51,6 +52,7 @@
 
 - Telegram: [@prof410](https://t.me/prof410)
 - Email: [prof410412@gmail.com](mailto:prof410412@gmail.com)
+- Сайт: [prof410.github.io](https://prof410.github.io/)
 
 ---
 
