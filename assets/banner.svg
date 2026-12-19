@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Илья Ильинский — Python-разработчик и аналитик данных">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Илья Ильинский — Python-разработка и аналитика данных">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b1220"/>
@@ -15,6 +15,6 @@
   <circle cx="1050" cy="90" r="130" fill="none" stroke="#4d8dd9" stroke-opacity="0.25" stroke-width="2"/>
   <circle cx="1050" cy="90" r="88" fill="none" stroke="#4d8dd9" stroke-opacity="0.20" stroke-width="2"/>
   <circle cx="1050" cy="90" r="46" fill="#2f6dad" fill-opacity="0.35"/>
-  <text x="64" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Илья Ильинский</text>
-  <text x="66" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#b9d4ee">Python-разработчик и аналитик данных</text>
+  <text x="64" y="122" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="500" fill="#ffffff">Илья Ильинский</text>
+  <text x="66" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#b9d4ee">Python-разработка и аналитика данных</text>
 </svg>
