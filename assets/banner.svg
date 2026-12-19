@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Илья Ильинский — разработчик и аналитик данных">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0e2440"/>
+      <stop offset="100%" stop-color="#17466d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="88%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="28" fill="url(#glow)"/>
+  <circle cx="1050" cy="90" r="130" fill="none" stroke="#4d8dd9" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1050" cy="90" r="88" fill="none" stroke="#4d8dd9" stroke-opacity="0.20" stroke-width="2"/>
+  <circle cx="1050" cy="90" r="46" fill="#2f6dad" fill-opacity="0.35"/>
+  <text x="64" y="105" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Илья Ильинский</text>
+  <text x="66" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#b9d4ee">Разработчик и аналитик данных</text>
+  <text x="66" y="204" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#8eb3d2">ИИ-помощники по документам · данные · автоматизация</text>
+</svg>
