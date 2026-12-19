@@ -1,28 +1,56 @@
-# Илья Ильинский
+<p align="center">
+  <img src="assets/banner.svg" alt="Илья Ильинский — разработчик и аналитик данных" width="100%">
+</p>
 
-Разработчик и аналитик данных. Работаю в электроэнергетике: собираю и обрабатываю данные, автоматизирую процессы и делаю ИИ-инструменты для работы с документами.
+<p align="center">
+  <a href="https://t.me/prof410"><img src="https://img.shields.io/badge/Telegram-@prof410-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="mailto:prof410412@gmail.com"><img src="https://img.shields.io/badge/Email-prof410412@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## Чем занимаюсь
+## Обо мне
 
-- **ИИ-помощники по документам (RAG)** — отвечают на вопросы по нормативной базе со ссылкой на документ и пункт.
-- **Сбор и обработка данных** — парсеры, выгрузки, сводные таблицы и отчёты.
-- **Автоматизация** — Telegram-боты, скрипты, дашборды.
+Работаю в электроэнергетике: аналитика данных, сбор и обработка информации, автоматизация процессов. Делаю инструменты, которые убирают ручную работу: парсеры, Telegram-боты, отчёты, ИИ-поиск по документам.
+
+Люблю доводить задачу от идеи до работающего сервиса — от сбора данных до интерфейса и внедрения.
+
+## Опыт
+
+**Аналитик данных / разработчик** · электроэнергетика · 3 года
+
+- аналитика данных и подготовка сводных материалов;
+- сбор, обработка и ведение баз данных; Excel и Google Таблицы;
+- разработка внутренних ИИ-инструментов и автоматизация процессов.
 
 ## Проекты
 
-**1. RAG4** — корпоративный ИИ-консультант по нормативным документам электроэнергетики.
+### RAG4 — ИИ-консультант по нормативным документам
 
-**2. Парсинг ПУНЦ** — автоматический сбор и свод данных о предельных уровнях нерегулируемых цен с сайта АТС (atsenergo.ru).
+Внутренний корпоративный сервис, который отвечает на вопросы сотрудников по нормативным документам электроэнергетики и показывает, из какого документа и пункта взят ответ. Включает реестр документов, проверку актуальности редакций, разграничение доступа и журнал действий.
 
-**3. Сбор данных с сайтов ГП** — автоматизированный сбор и анализ данных с сайтов гарантирующих поставщиков.
+### Парсинг ПУНЦ
+
+Автоматический сбор и разбор данных о предельных уровнях нерегулируемых цен с сайта АТС (atsenergo.ru): скачивание файлов, обработка и сборка сводных таблиц по 134 участникам рынка за месяц.
+
+### Сбор данных с сайтов ГП
+
+Автоматический сбор и анализ данных с сайтов гарантирующих поставщиков.
 
 ## Стек
 
-Python · pandas · Excel / Google Таблицы · FastAPI · React · Telegram / Telethon · LLM / RAG
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![LLM / RAG](https://img.shields.io/badge/LLM_%2F_RAG-6A5ACD?style=for-the-badge)
 
 ## Контакты
 
-Telegram: [@prof410](https://t.me/prof410) · Email: [prof410412@gmail.com](mailto:prof410412@gmail.com)
+- Telegram: [@prof410](https://t.me/prof410)
+- Email: [prof410412@gmail.com](mailto:prof410412@gmail.com)
 
 ---
 
