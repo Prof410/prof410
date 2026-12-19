@@ -1,40 +1,29 @@
-<img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"/></h1> 
+# Илья Ильинский
 
-### Hi there! 👋 My name is Ilya.
+Разработчик и аналитик данных. Работаю в электроэнергетике: собираю и обрабатываю данные, автоматизирую процессы и делаю ИИ-инструменты для работы с документами.
 
-### Analytics Department Lead | Data Analyst
+## Чем занимаюсь
 
-Working in the energy sector, where I lead an analytics team and specialize in transforming complex data into strategic business solutions.
+- **ИИ-помощники по документам (RAG)** — отвечают на вопросы по нормативной базе со ссылкой на документ и пункт.
+- **Сбор и обработка данных** — парсеры, выгрузки, сводные таблицы и отчёты.
+- **Автоматизация** — Telegram-боты, скрипты, дашборды.
 
+## Проекты
 
-![YourName's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=radical)
+**1. RAG4** — корпоративный ИИ-консультант по нормативным документам электроэнергетики.
 
-### 🛠 Tech Stack
+**2. Парсинг ПУНЦ** — автоматический сбор и свод данных о предельных уровнях нерегулируемых цен с сайта АТС (atsenergo.ru).
 
-**🧠 Large Language Models:**
-![OpenAI GPT](https://img.shields.io/badge/OpenAI_GPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-00A67E?style=for-the-badge)
+**3. Сбор данных с сайтов ГП** — автоматизированный сбор и анализ данных с сайтов гарантирующих поставщиков.
 
-**🤖 ML Frameworks:**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-3776AB?style=for-the-badge)
+## Стек
 
-**📈 Data & Visualization:**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+Python · pandas · Excel / Google Таблицы · FastAPI · React · Telegram / Telethon · LLM / RAG
 
-**Tools:**
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## Контакты
 
+Telegram: [@prof410](https://t.me/prof410) · Email: [prof410412@gmail.com](mailto:prof410412@gmail.com)
 
+---
 
-### 📫 How to reach me:
-
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/prof410)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prof410@yandex.ru)
+Открыт к интересным задачам: автоматизация, RAG, сбор и обработка данных.
